@@ -1,0 +1,80 @@
+﻿type,sourceName,unit,startDate,endDate,value
+HKQuantityTypeIdentifierHeight,Health,ft,2025-06-14 19:19:12 +0545,2025-06-14 19:19:12 +0545,5.58333
+HKQuantityTypeIdentifierBodyMass,Health,lb,2025-06-14 19:19:12 +0545,2025-06-14 19:19:12 +0545,130
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 08:15:12 +0545,2024-05-14 08:24:30 +0545,420
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 08:30:15 +0545,2024-05-14 08:40:20 +0545,635
+HKQuantityTypeIdentifierHeartRate,Apple Watch,count/min,2024-05-14 08:45:10 +0545,2024-05-14 08:45:10 +0545,72
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 09:05:10 +0545,2024-05-14 09:14:45 +0545,512
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 09:30:20 +0545,2024-05-14 09:39:50 +0545,380
+HKQuantityTypeIdentifierActiveEnergyBurned,Apple Watch,kcal,2024-05-14 09:45:00 +0545,2024-05-14 10:00:00 +0545,85.5
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 10:00:12 +0545,2024-05-14 10:10:15 +0545,720
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 10:30:10 +0545,2024-05-14 10:39:45 +0545,850
+HKQuantityTypeIdentifierDistanceWalkingRunning,Apple Watch,km,2024-05-14 10:45:00 +0545,2024-05-14 11:15:00 +0545,1.25
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 11:00:05 +0545,2024-05-14 11:09:55 +0545,640
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 11:30:15 +0545,2024-05-14 11:39:50 +0545,490
+HKQuantityTypeIdentifierFlightsClimbed,Generic,count,2024-05-14 11:45:00 +0545,2024-05-14 12:00:00 +0545,6
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 12:00:10 +0545,2024-05-14 12:10:20 +0545,780
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 12:30:25 +0545,2024-05-14 12:39:55 +0545,560
+HKQuantityTypeIdentifierOxygenSaturation,Health,%,2024-05-14 12:45:00 +0545,2024-05-14 12:45:00 +0545,98
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 13:00:15 +0545,2024-05-14 13:10:10 +0545,910
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 13:30:20 +0545,2024-05-14 13:39:45 +0545,430
+HKQuantityTypeIdentifierRespiratoryRate,Apple Watch,count/min,2024-05-14 13:45:00 +0545,2024-05-14 13:45:00 +0545,16
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 14:00:10 +0545,2024-05-14 14:09:50 +0545,680
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 14:30:15 +0545,2024-05-14 14:40:05 +0545,1050
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 15:00:20 +0545,2024-05-14 15:09:55 +0545,740
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 15:30:10 +0545,2024-05-14 15:40:15 +0545,590
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 16:00:15 +0545,2024-05-14 16:10:20 +0545,870
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 16:30:10 +0545,2024-05-14 16:39:50 +0545,960
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 17:00:20 +0545,2024-05-14 17:10:10 +0545,1120
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 17:30:15 +0545,2024-05-14 17:40:05 +0545,830
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 18:00:10 +0545,2024-05-14 18:09:55 +0545,690
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 18:30:20 +0545,2024-05-14 18:40:15 +0545,450
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 19:00:10 +0545,2024-05-14 19:10:20 +0545,980
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-14 19:30:15 +0545,2024-05-14 19:39:55 +0545,760
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 08:00:10 +0545,2024-05-15 08:10:15 +0545,540
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 08:30:20 +0545,2024-05-15 08:40:10 +0545,720
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 09:00:15 +0545,2024-05-15 09:10:05 +0545,630
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 09:30:10 +0545,2024-05-15 09:40:20 +0545,890
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 10:00:20 +0545,2024-05-15 10:10:15 +0545,470
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 10:30:10 +0545,2024-05-15 10:40:05 +0545,810
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 11:00:15 +0545,2024-05-15 11:10:10 +0545,670
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 11:30:20 +0545,2024-05-15 11:40:15 +0545,920
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 12:00:10 +0545,2024-05-15 12:10:05 +0545,580
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 12:30:15 +0545,2024-05-15 12:40:10 +0545,750
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 13:00:20 +0545,2024-05-15 13:10:15 +0545,1020
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 13:30:10 +0545,2024-05-15 13:40:05 +0545,690
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 14:00:15 +0545,2024-05-15 14:10:20 +0545,850
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 14:30:20 +0545,2024-05-15 14:40:15 +0545,1150
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 15:00:10 +0545,2024-05-15 15:10:05 +0545,620
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 15:30:15 +0545,2024-05-15 15:40:10 +0545,780
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 16:00:20 +0545,2024-05-15 16:10:15 +0545,940
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 16:30:10 +0545,2024-05-15 16:40:05 +0545,1080
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 17:00:15 +0545,2024-05-15 17:10:20 +0545,870
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 17:30:20 +0545,2024-05-15 17:40:15 +0545,730
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 18:00:10 +0545,2024-05-15 18:10:05 +0545,990
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 18:30:15 +0545,2024-05-15 18:40:10 +0545,650
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 19:00:20 +0545,2024-05-15 19:10:15 +0545,820
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-15 19:30:10 +0545,2024-05-15 19:40:05 +0545,730
+HKQuantityTypeIdentifierBodyTemperature,Health,degC,2024-05-15 20:00:00 +0545,2024-05-15 20:00:00 +0545,36.7
+HKQuantityTypeIdentifierDietaryWater,Health,mL,2024-05-15 20:15:00 +0545,2024-05-15 20:20:00 +0545,250
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-16 08:20:10 +0545,2024-05-16 08:29:55 +0545,580
+HKQuantityTypeIdentifierHeartRate,Apple Watch,count/min,2024-05-16 08:35:00 +0545,2024-05-16 08:35:00 +0545,76
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-16 09:00:15 +0545,2024-05-16 09:10:10 +0545,725
+HKQuantityTypeIdentifierActiveEnergyBurned,Apple Watch,kcal,2024-05-16 09:15:00 +0545,2024-05-16 09:30:00 +0545,62.4
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-16 10:00:20 +0545,2024-05-16 10:10:15 +0545,840
+HKQuantityTypeIdentifierDistanceWalkingRunning,Apple Watch,km,2024-05-16 10:15:00 +0545,2024-05-16 10:45:00 +0545,1.8
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-16 11:00:10 +0545,2024-05-16 11:09:55 +0545,465
+HKQuantityTypeIdentifierFlightsClimbed,Generic,count,2024-05-16 11:15:00 +0545,2024-05-16 11:30:00 +0545,4
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-16 12:00:15 +0545,2024-05-16 12:10:10 +0545,910
+HKQuantityTypeIdentifierOxygenSaturation,Health,%,2024-05-16 12:15:00 +0545,2024-05-16 12:15:00 +0545,97
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-16 13:00:20 +0545,2024-05-16 13:10:15 +0545,635
+HKQuantityTypeIdentifierRespiratoryRate,Apple Watch,count/min,2024-05-16 13:15:00 +0545,2024-05-16 13:15:00 +0545,17
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-16 14:00:10 +0545,2024-05-16 14:10:05 +0545,780
+HKQuantityTypeIdentifierDietaryWater,Health,mL,2024-05-16 14:15:00 +0545,2024-05-16 14:20:00 +0545,300
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-16 15:00:15 +0545,2024-05-16 15:10:10 +0545,550
+HKQuantityTypeIdentifierHeartRate,Apple Watch,count/min,2024-05-16 15:15:00 +0545,2024-05-16 15:15:00 +0545,82
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-16 16:00:20 +0545,2024-05-16 16:10:15 +0545,1025
+HKQuantityTypeIdentifierActiveEnergyBurned,Apple Watch,kcal,2024-05-16 16:15:00 +0545,2024-05-16 16:30:00 +0545,94.8
+HKQuantityTypeIdentifierStepCount,Generic,count,2024-05-16 17:00:10 +0545,2024-05-16 17:10:05 +0545,890
+HKQuantityTypeIdentifierBodyTemperature,Health,degC,2024-05-16 17:15:00 +0545,2024-05-16 17:15:00 +0545,36.8
+HKQuantityTypeIdentifierHeartRate,Apple Watch,count/min,2024-05-16 18:00:00 +0545,2024-05-16 18:00:00 +0545,74
