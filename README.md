@@ -21,6 +21,7 @@ It uses SQL for data extraction and transformation and R for data analysis and v
 
 ## Project Structure
 
+```
 Apple_Health_Walking_Analysis/
 ├── health_data_xml_to_csv/
 │   └── health_data_xml_to_csv.py
@@ -51,6 +52,7 @@ Apple_Health_Walking_Analysis/
 ├── Apple_Health_Walking_Analysis.Rproj
 ├── Dummy_AppleHealthData.csv
 └── README.md
+```
 
 ## Visualizations
 
